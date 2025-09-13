@@ -130,7 +130,7 @@ export default function ContactForm() {
       // Fallback to mailto link for immediate deployment
       const subject = `VFX Project Inquiry from ${formData.name}`;
       const body = `Name: ${formData.name}\nEmail: ${formData.email}\nCompany: ${formData.company || 'Not specified'}\nProject Type: ${formData.projectType || 'Not specified'}\nBudget: ${formData.budget || 'Not specified'}\nTimeline: ${formData.timeline || 'Not specified'}\n\nMessage:\n${formData.message}`;
-      const mailtoLink = `mailto:REPLACE_WITH_YOUR_EMAIL@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      const mailtoLink = `mailto:amakhan99@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
       
       window.open(mailtoLink, '_blank');
       
@@ -214,8 +214,8 @@ export default function ContactForm() {
                   <Mail className="w-6 h-6 text-primary mt-1" />
                   <div>
                     <div className="font-medium">Email</div>
-                    <a href="mailto:alex@vfxartist.com" className="text-muted-foreground hover:text-primary transition-colors">
-                      alex@vfxartist.com
+                    <a href="mailto:amakhan99@gmail.com" className="text-muted-foreground hover:text-primary transition-colors">
+                      amakhan99@gmail.com
                     </a>
                   </div>
                 </div>
@@ -224,8 +224,8 @@ export default function ContactForm() {
                   <Phone className="w-6 h-6 text-primary mt-1" />
                   <div>
                     <div className="font-medium">Phone</div>
-                    <a href="tel:+1234567890" className="text-muted-foreground hover:text-primary transition-colors">
-                      +1 (234) 567-8900
+                    <a href="tel:+917703889933" className="text-muted-foreground hover:text-primary transition-colors">
+                      +91 7703889933
                     </a>
                   </div>
                 </div>
@@ -234,7 +234,7 @@ export default function ContactForm() {
                   <MapPin className="w-6 h-6 text-primary mt-1" />
                   <div>
                     <div className="font-medium">Location</div>
-                    <div className="text-muted-foreground">Los Angeles, CA</div>
+                    <div className="text-muted-foreground">Yamuna Vihar, Delhi</div>
                     <div className="text-sm text-muted-foreground">Available worldwide (Remote)</div>
                   </div>
                 </div>

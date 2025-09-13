@@ -117,23 +117,30 @@ export default function AboutSection() {
 
             <div className="space-y-6 text-foreground/90 leading-relaxed">
               <p>
-                I'm an <span className="text-primary font-medium">Unreal Engine Artist</span> with 6 years of specialized experience 
-                in creating immersive digital experiences. Currently working at <span className="text-primary font-medium">Double Negative Pvt Ltd</span> 
-                since September 2022, where I leverage Unreal Engine's cutting-edge capabilities to build interactive walkthroughs, 
-                VR experiences, and real-time visualizations.
+                I'm <span className="text-primary font-medium">Mohd Usama Khan</span>, a passionate Unreal Engine Artist and 3D Visualizer with 
+                <span className="text-primary font-medium">6+ years of professional experience</span> creating breathtaking digital experiences. 
+                Currently driving innovation at <span className="text-primary font-medium">Double Negative Pvt Ltd</span> since September 2022, 
+                I specialize in transforming architectural visions into immersive, photorealistic experiences.
               </p>
               
               <p>
-                I combine technical programming skills in <span className="text-primary font-medium">C++ and Python</span> with artistic vision 
-                to create optimized, interactive projects. My expertise extends to advanced Unreal features like 
-                Lumen global illumination, Path Tracing, Blueprint visual scripting, and Procedural Content Generation (PCG).
+                My journey spans from crafting stunning <span className="text-primary font-medium">exterior architectural visualizations</span> 
+                to developing complex <span className="text-primary font-medium">VR experiences and interactive walkthroughs</span>. 
+                I merge technical programming expertise in <span className="text-primary font-medium">C++, Python, and SQL</span> with artistic excellence, 
+                utilizing cutting-edge features like Lumen Global Illumination, Path Tracing, and advanced Blueprint scripting.
               </p>
 
               <p>
-                From exterior architectural walkthroughs to complex interior visualizations, I've delivered 
-                professional projects that showcase both technical excellence and visual storytelling. 
-                I also work with traditional 3D tools like <span className="text-primary font-medium">3ds Max, Corona, and V-Ray</span>, 
-                along with compositing knowledge in DaVinci Resolve and Nuke.
+                What sets me apart is my comprehensive approach to digital storytelling. From the initial concept to final delivery, 
+                I ensure every project showcases both <span className="text-primary font-medium">technical innovation and visual mastery</span>. 
+                My portfolio spans luxury residential complexes, commercial spaces, exhibition stalls, and interactive media—each 
+                crafted with meticulous attention to detail and optimized for real-time performance.
+              </p>
+
+              <p>
+                Beyond Unreal Engine, I'm proficient in the complete 3D pipeline: <span className="text-primary font-medium">3ds Max, 
+                Corona Renderer, V-Ray</span>, and post-production in DaVinci Resolve. This versatility allows me to deliver 
+                end-to-end solutions that exceed client expectations and push the boundaries of what's possible in real-time visualization.
               </p>
             </div>
 
@@ -180,8 +187,9 @@ export default function AboutSection() {
 
             {/* Quote */}
             <blockquote className="border-l-4 border-primary pl-6 italic text-muted-foreground">
-              "Real-time rendering isn't just about speed—it's about creating interactive experiences 
-              that allow users to explore and connect with digital worlds."
+              "Every project is an opportunity to push creative boundaries. I believe in combining cutting-edge technology 
+              with artistic vision to create experiences that don't just showcase spaces—they make people feel connected to them."
+              <cite className="block mt-2 text-sm not-italic">— Mohd Usama Khan</cite>
             </blockquote>
           </div>
         </div>

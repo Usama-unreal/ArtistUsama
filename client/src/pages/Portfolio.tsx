@@ -121,15 +121,15 @@ export default function Portfolio() {
               <div>
                 <h4 className="font-semibold mb-4">Connect</h4>
                 <div className="space-y-2 text-sm text-muted-foreground">
-                  <div>Los Angeles, CA</div>
-                  <div>alex@vfxartist.com</div>
+                  <div>Yamuna Vihar, Delhi</div>
+                  <div>amakhan99@gmail.com</div>
                   <div>Available for worldwide projects</div>
                 </div>
               </div>
             </div>
             
             <div className="border-t mt-8 pt-8 text-center text-sm text-muted-foreground">
-              <p>&copy; {new Date().getFullYear()} Alex Render. All rights reserved.</p>
+              <p>&copy; {new Date().getFullYear()} Usama Khan. All rights reserved.</p>
             </div>
           </div>
         </footer>
