@@ -138,15 +138,15 @@ const portfolioItems: PortfolioItem[] = [
   },
   {
     id: "10", 
-    title: "Music Video VFX",
+    title: "Ved Movie Music video",
     category: "Music Videos",
     image: "https://img.youtube.com/vi/b9ydYS_rGfM/hqdefault.jpg",
     youtubeUrl: "https://www.youtube.com/watch?v=b9ydYS_rGfM",
-    description: "Advanced VFX work for music video using Unreal Engine's particle systems and post-processing effects",
-    tools: ["Unreal Engine", "VFX", "Particle Systems", "Post Processing"],
-    year: "2024",
+    description: "level design in unreal engine track camera and replace green screen and add environment",
+    tools: ["3ds Max", "Unreal Engine", "PF Track", "Blender"],
+    year: "2023",
     type: "youtube",
-    client: "Music Artist"
+    client: "work in famous studio"
   },
   {
     id: "11",
