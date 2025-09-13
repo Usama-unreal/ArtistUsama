@@ -117,38 +117,23 @@ export default function AboutSection() {
 
             <div className="space-y-6 text-foreground/90 leading-relaxed">
               <p>
-                I'm <span className="text-primary font-medium">Mohd Usama Khan</span>, a Hollywood VFX Artist and 3D Visualization Specialist with 
-                <span className="text-primary font-medium">official IMDB credit</span> for major film "Here" (2024) starring Tom Hanks and Robin Wright. 
-                With <span className="text-primary font-medium">6+ years of professional expertise</span>, I've delivered 75+ projects spanning 
-                Hollywood films, global brand campaigns, and immersive architectural visualizations.
+                I'm Mohd Usama Khan, a Hollywood VFX Artist and 3D Visualization Specialist with an official IMDB credit for the film Here (2024) starring Tom Hanks and Robin Wright. I have over 6 years of experience and have worked on projects like Hollywood films, brand campaigns, and architectural visualizations.
               </p>
               
               <p>
-                My professional experience includes contributing to <span className="text-primary font-medium">major Hollywood productions</span> 
-                and working with <span className="text-primary font-medium">international brands like LG, Philips, and Tata Motors</span>. 
-                I specialize in photorealistic visualization, advanced particle systems, green screen integration, and environment creation 
-                using cutting-edge technology including Unreal Engine 5, 3ds Max, and industry-standard VFX pipelines.
+                I've had the chance to contribute to major Hollywood productions and work with international brands. My focus is on photorealistic visualization, green screen integration, and environment creation using tools like Unreal Engine 5, 3ds Max, and standard VFX pipelines.
               </p>
 
               <p>
-                My technical expertise spans <span className="text-primary font-medium">Hollywood-grade VFX pipelines</span> to commercial 
-                advertising and architectural visualization. I excel in <span className="text-primary font-medium">de-aging sequences, 
-                environment extensions, camera tracking, and complex compositing</span> while maintaining the highest industry standards 
-                for visual quality and technical precision.
+                My skills cover advertising and architectural visualization. I'm good with de-aging sequences, environment extensions, and camera tracking, always trying to keep the visual quality and technical accuracy at the highest level.
               </p>
 
               <p>
-                Recent achievements include contributing to a <span className="text-primary font-medium">$50M+ Hollywood production</span> 
-                with Robert Zemeckis, creating global campaigns for Fortune 500 companies, and delivering premium architectural 
-                visualizations for international real estate developments. My work consistently meets the demanding standards 
-                of Hollywood studios, major advertising agencies, and luxury real estate developers worldwide.
+                Some of my recent work includes contributing to a $50M+ Hollywood movie with Robert Zemeckis, working on global campaigns, and delivering architectural visualizations for real estate projects. I always try to meet the high expectations of studios, agencies, and developers.
               </p>
 
               <p>
-                Based in <span className="text-primary font-medium">Delhi</span> and collaborating with global studios, I bring 
-                Hollywood-level production values to every project. My comprehensive skill set bridges the gap between 
-                <span className="text-primary font-medium">cinematic storytelling and technical precision</span>, delivering 
-                exceptional results whether for major film productions, international advertising campaigns, or luxury real estate developments.
+                I'm based in Delhi but work with teams all over the world. I aim to bring Hollywood level production values to every project I take on. I believe storytelling and technical precision go hand in hand, and I always try to deliver the best results whether it's for films, advertising, or real estate.
               </p>
             </div>
 
