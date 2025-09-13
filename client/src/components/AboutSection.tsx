@@ -9,9 +9,9 @@ export default function AboutSection() {
   const sectionRef = useRef<HTMLDivElement>(null);
 
   const achievements = [
-    { icon: <Award className="w-5 h-5" />, label: "Freelance Projects", count: "50+" },
+    { icon: <Award className="w-5 h-5" />, label: "Professional Projects", count: "50+" },
     { icon: <Users className="w-5 h-5" />, label: "VR Experiences", count: "15+" },
-    { icon: <Calendar className="w-5 h-5" />, label: "Years in Industry", count: "6+" },
+    { icon: <Calendar className="w-5 h-5" />, label: "Years Experience", count: "6+" },
   ];
 
   const specializations = [
@@ -44,7 +44,10 @@ export default function AboutSection() {
 
   const handleDownloadCV = () => {
     console.log("Download CV clicked");
-    // todo: remove mock functionality - replace with actual CV download
+    const link = document.createElement('a');
+    link.href = '/Usama_Khan_CV_2024.pdf';
+    link.download = 'Usama_Khan_CV_2024.pdf';
+    link.click();
   };
 
   const handleViewCredentials = () => {
@@ -115,19 +118,20 @@ export default function AboutSection() {
             <div className="space-y-6 text-foreground/90 leading-relaxed">
               <p>
                 I'm an <span className="text-primary font-medium">Unreal Engine Artist</span> with 6 years of specialized experience 
-                in creating immersive digital experiences. My expertise lies in leveraging Unreal Engine's 
-                cutting-edge capabilities to build interactive walkthroughs, VR experiences, and real-time visualizations.
+                in creating immersive digital experiences. Currently working at <span className="text-primary font-medium">Double Negative Pvt Ltd</span> 
+                since September 2022, where I leverage Unreal Engine's cutting-edge capabilities to build interactive walkthroughs, 
+                VR experiences, and real-time visualizations.
               </p>
               
               <p>
                 I combine technical programming skills in <span className="text-primary font-medium">C++ and Python</span> with artistic vision 
-                to create optimized, interactive projects. My knowledge extends to advanced Unreal features like 
+                to create optimized, interactive projects. My expertise extends to advanced Unreal features like 
                 Lumen global illumination, Path Tracing, Blueprint visual scripting, and Procedural Content Generation (PCG).
               </p>
 
               <p>
                 From exterior architectural walkthroughs to complex interior visualizations, I've delivered 
-                numerous freelance projects that showcase both technical excellence and visual storytelling. 
+                professional projects that showcase both technical excellence and visual storytelling. 
                 I also work with traditional 3D tools like <span className="text-primary font-medium">3ds Max, Corona, and V-Ray</span>, 
                 along with compositing knowledge in DaVinci Resolve and Nuke.
               </p>
