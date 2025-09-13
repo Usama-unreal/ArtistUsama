@@ -2,7 +2,7 @@ import { useState, useEffect, useRef } from "react";
 import { Badge } from "@/components/ui/badge";
 import { Download, Award, Users, Calendar } from "lucide-react";
 import MagneticButton from "./MagneticButton";
-import profileImage from "@assets/generated_images/Professional_artist_headshot_portrait_35684f42.png";
+import profileImage from "@assets/WhatsApp Image 2025-09-13 at 10.43.39 PM_1757784344328.jpeg";
 
 export default function AboutSection() {
   const [isInView, setIsInView] = useState(false);
