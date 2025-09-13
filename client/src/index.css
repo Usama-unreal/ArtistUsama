@@ -213,48 +213,12 @@
 
   body {
     @apply font-sans antialiased text-foreground;
-    background: 
-      conic-gradient(from 0deg at 50% 50%, 
-        hsl(220, 40%, 2%) 0deg,
-        hsl(260, 60%, 4%) 45deg,
-        hsl(280, 80%, 6%) 90deg,
-        hsl(300, 70%, 8%) 135deg,
-        hsl(320, 50%, 5%) 180deg,
-        hsl(240, 70%, 7%) 225deg,
-        hsl(200, 60%, 4%) 270deg,
-        hsl(180, 40%, 3%) 315deg,
-        hsl(220, 40%, 2%) 360deg
-      );
+    background: hsl(12, 8%, 6%);
     position: relative;
     overflow-x: hidden;
-    animation: conicRotate 25s ease-in-out infinite;
   }
   
-  /* Enhanced rotating conic gradient with smooth transitions */
-  @keyframes conicRotate {
-    0% { 
-      filter: hue-rotate(0deg) brightness(0.8) contrast(1.2); 
-      transform: rotate(0deg) scale(1);
-    }
-    25% { 
-      filter: hue-rotate(90deg) brightness(1) contrast(1.4);
-      transform: rotate(90deg) scale(1.02);
-    }
-    50% { 
-      filter: hue-rotate(180deg) brightness(0.9) contrast(1.3);
-      transform: rotate(180deg) scale(1.01);
-    }
-    75% { 
-      filter: hue-rotate(270deg) brightness(1.1) contrast(1.5);
-      transform: rotate(270deg) scale(1.03);
-    }
-    100% { 
-      filter: hue-rotate(360deg) brightness(0.8) contrast(1.2);
-      transform: rotate(360deg) scale(1);
-    }
-  }
-  
-  /* Holographic data streams */
+  /* Simple rotating gradient background */
   body::before {
     content: '';
     position: fixed;
@@ -262,33 +226,28 @@
     left: 0;
     width: 100%;
     height: 100%;
-    background-image: 
-      linear-gradient(45deg, transparent 40%, rgba(139, 92, 246, 0.05) 50%, transparent 60%),
-      linear-gradient(-45deg, transparent 40%, rgba(79, 70, 229, 0.08) 50%, transparent 60%),
-      linear-gradient(135deg, transparent 45%, rgba(147, 51, 234, 0.04) 55%, transparent 65%);
-    background-size: 200px 200px, 150px 150px, 300px 300px;
-    animation: dataStream 12s ease-in-out infinite;
-    z-index: -2;
+    background: conic-gradient(from 0deg at 50% 50%, 
+      hsl(220, 40%, 6%) 0deg,
+      hsl(260, 55%, 8%) 90deg,
+      hsl(300, 50%, 9%) 180deg,
+      hsl(240, 50%, 8%) 270deg,
+      hsl(220, 40%, 6%) 360deg
+    );
+    animation: bgRotate 40s linear infinite;
+    opacity: 0.6;
+    z-index: -1;
     pointer-events: none;
+    will-change: transform;
   }
   
-  /* Data stream animation */
-  @keyframes dataStream {
-    0% { 
-      transform: translateX(-100px) translateY(-50px); 
-      opacity: 0.6; 
-    }
-    50% { 
-      transform: translateX(100px) translateY(50px); 
-      opacity: 1; 
-    }
-    100% { 
-      transform: translateX(-100px) translateY(-50px); 
-      opacity: 0.6; 
+  /* Simple rotation animation */
+  @keyframes bgRotate {
+    to { 
+      transform: rotate(360deg); 
     }
   }
   
-  /* Hexagonal tech pattern */
+  /* Dark overlay for better readability */
   body::after {
     content: '';
     position: fixed;
@@ -296,25 +255,19 @@
     left: 0;
     width: 100%;
     height: 100%;
-    background-image: 
-      radial-gradient(circle at 25% 25%, rgba(139, 92, 246, 0.03) 1px, transparent 1px),
-      radial-gradient(circle at 75% 75%, rgba(168, 85, 247, 0.04) 1px, transparent 1px),
-      radial-gradient(circle at 50% 100%, rgba(147, 51, 234, 0.02) 2px, transparent 2px);
-    background-size: 120px 120px, 80px 80px, 200px 200px;
-    animation: techPulse 18s ease-in-out infinite;
+    background: radial-gradient(ellipse at center, 
+      transparent 0%, 
+      rgba(0, 0, 0, 0.35) 60%, 
+      rgba(0, 0, 0, 0.6) 100%
+    );
     z-index: -1;
     pointer-events: none;
   }
   
-  /* Tech pattern pulse */
-  @keyframes techPulse {
-    0%, 100% { 
-      transform: scale(1) rotate(0deg);
-      opacity: 0.4;
-    }
-    50% { 
-      transform: scale(1.02) rotate(180deg);
-      opacity: 0.8;
+  /* Respect user motion preferences */
+  @media (prefers-reduced-motion: reduce) {
+    body::before {
+      animation: none;
     }
   }
 }
