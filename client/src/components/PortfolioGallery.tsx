@@ -235,6 +235,18 @@ const portfolioItems: PortfolioItem[] = [
     year: "2024",
     type: "youtube"
   },
+  // Latest Project
+  {
+    id: "18",
+    title: "Latest Creative Project",
+    category: "Music Videos",
+    image: "https://img.youtube.com/vi/Yxzbjl5WZ5E/hqdefault.jpg",
+    youtubeUrl: "https://www.youtube.com/watch?v=Yxzbjl5WZ5E",
+    description: "Latest creative project showcasing advanced Unreal Engine techniques and visual storytelling",
+    tools: ["Unreal Engine", "Creative Direction", "Visual Effects"],
+    year: "2024",
+    type: "youtube"
+  },
 ];
 
 const categories = ["All", "Exterior Visualization", "Interior Design", "Exterior Animation", "Interior Animation", "Commercial Visualization", "Music Videos", "Commercial Advertisements", "Automotive Visualization", "Film Exports"];
