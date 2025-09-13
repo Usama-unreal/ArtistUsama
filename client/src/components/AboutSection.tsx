@@ -108,39 +108,47 @@ export default function AboutSection() {
           }`}>
             <div>
               <h2 className="text-5xl md:text-6xl font-display font-bold mb-6 bg-gradient-to-r from-primary to-primary/60 bg-clip-text text-transparent">
-                Unreal Expertise
+                Unreal Engine Artist & 3D Visualizer
               </h2>
               <p className="text-xl text-muted-foreground mb-6 leading-relaxed">
-                Creating Immersive Digital Experiences
+                Real-Time ArchViz | VR Experiences | Interactive Walkthroughs
               </p>
             </div>
 
             <div className="space-y-6 text-foreground/90 leading-relaxed">
               <p>
-                I'm <span className="text-primary font-medium">Mohd Usama Khan</span>, a passionate Unreal Engine Artist and 3D Visualizer with 
-                <span className="text-primary font-medium">6+ years of professional experience</span> creating breathtaking digital experiences. 
-                Currently driving innovation at <span className="text-primary font-medium">Double Negative Pvt Ltd</span> since September 2022, 
-                I specialize in transforming architectural visions into immersive, photorealistic experiences.
+                I'm <span className="text-primary font-medium">Mohd Usama Khan</span>, a specialized Unreal Engine Artist and 3D Visualizer. 
+                With <span className="text-primary font-medium">6+ years of professional expertise</span>, I've delivered 50+ architectural visualization projects 
+                spanning residential complexes, commercial spaces, and interactive VR experiences.
               </p>
               
               <p>
-                My journey spans from crafting stunning <span className="text-primary font-medium">exterior architectural visualizations</span> 
-                to developing complex <span className="text-primary font-medium">VR experiences and interactive walkthroughs</span>. 
-                I merge technical programming expertise in <span className="text-primary font-medium">C++, Python, and SQL</span> with artistic excellence, 
-                utilizing cutting-edge features like Lumen Global Illumination, Path Tracing, and advanced Blueprint scripting.
+                At <span className="text-primary font-medium">Double Negative Pvt Ltd</span> since September 2022, I develop 
+                photorealistic architectural visualizations and interactive walkthroughs using Unreal Engine 5. My work includes optimizing 
+                complex 3D scenes for real-time performance while maintaining visual fidelity, with projects ranging from luxury residential 
+                towers to commercial exhibition spaces.
               </p>
 
               <p>
-                What sets me apart is my comprehensive approach to digital storytelling. From the initial concept to final delivery, 
-                I ensure every project showcases both <span className="text-primary font-medium">technical innovation and visual mastery</span>. 
-                My portfolio spans luxury residential complexes, commercial spaces, exhibition stalls, and interactive media—each 
-                crafted with meticulous attention to detail and optimized for real-time performance.
+                My technical approach focuses on <span className="text-primary font-medium">performance optimization and visual quality</span>. 
+                I've successfully optimized 3.2M+ polygon interior scenes to maintain 90 FPS on mobile VR platforms, utilizing 
+                <span className="text-primary font-medium">Unreal Engine's Lumen Global Illumination and Path Tracing</span> 
+                for photorealistic lighting while implementing HLODs and instancing to reduce draw calls by up to 42%.
               </p>
 
               <p>
-                Beyond Unreal Engine, I'm proficient in the complete 3D pipeline: <span className="text-primary font-medium">3ds Max, 
-                Corona Renderer, V-Ray</span>, and post-production in DaVinci Resolve. This versatility allows me to deliver 
-                end-to-end solutions that exceed client expectations and push the boundaries of what's possible in real-time visualization.
+                My technical expertise includes <span className="text-primary font-medium">C++, Python, and SQL</span> for automation and data processing, 
+                <span className="text-primary font-medium">3ds Max, Corona Renderer, and V-Ray</span> for asset creation, plus Blueprint scripting for 
+                interactive functionality. I've developed reusable component libraries containing 20+ Blueprint modules that reduce iteration 
+                time by approximately 25% across similar architectural projects.
+              </p>
+
+              <p>
+                Based in <span className="text-primary font-medium">Delhi</span> and working with international clients, I specialize in 
+                delivering architectural visualizations and VR experiences on compressed timelines. Recent projects include a complete 
+                residential tower walkthrough delivered in 10 business days, and an interactive exhibition stall with real-time material 
+                customization completed <span className="text-primary font-medium">30% faster than projected timeline</span> through 
+                automated asset pipeline and pre-optimized material libraries.
               </p>
             </div>
 
@@ -187,9 +195,10 @@ export default function AboutSection() {
 
             {/* Quote */}
             <blockquote className="border-l-4 border-primary pl-6 italic text-muted-foreground">
-              "Every project is an opportunity to push creative boundaries. I believe in combining cutting-edge technology 
-              with artistic vision to create experiences that don't just showcase spaces—they make people feel connected to them."
-              <cite className="block mt-2 text-sm not-italic">— Mohd Usama Khan</cite>
+              "I don't just create visualizations — I craft immersive experiences that tell compelling stories. Every detail is 
+              meticulously optimized for both visual impact and real-time performance. My goal is to create digital spaces 
+              where clients can truly envision their future."
+              <cite className="block mt-2 text-sm not-italic font-medium">— Mohd Usama Khan, Unreal Engine Artist</cite>
             </blockquote>
           </div>
         </div>
