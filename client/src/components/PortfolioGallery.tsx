@@ -235,17 +235,18 @@ const portfolioItems: PortfolioItem[] = [
     year: "2024",
     type: "youtube"
   },
-  // Latest Project
+  // Hollywood Film Credit
   {
     id: "18",
-    title: "Latest Creative Project",
-    category: "Music Videos",
+    title: "Here (2024) - Hollywood Film",
+    category: "Film Exports",
     image: "https://img.youtube.com/vi/Yxzbjl5WZ5E/hqdefault.jpg",
     youtubeUrl: "https://www.youtube.com/watch?v=Yxzbjl5WZ5E",
-    description: "Latest creative project showcasing advanced Unreal Engine techniques and visual storytelling",
-    tools: ["Unreal Engine", "Creative Direction", "Visual Effects"],
+    description: "Visual Effects work on major Hollywood film 'Here' directed by Robert Zemeckis, starring Tom Hanks and Robin Wright. Contributed to VFX pipeline using Unreal Engine for this generational drama",
+    tools: ["Unreal Engine", "Visual Effects", "Film Pipeline", "Hollywood Production"],
     year: "2024",
-    type: "youtube"
+    type: "youtube",
+    client: "Sony Pictures / Miramax"
   },
 ];
 
