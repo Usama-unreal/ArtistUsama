@@ -60,7 +60,7 @@ export default function ContactForm() {
   ];
 
   const socialLinks = [
-    { icon: <Linkedin className="w-5 h-5" />, label: "LinkedIn", url: "https://linkedin.com/in/YOUR_USERNAME" },
+    { icon: <Linkedin className="w-5 h-5" />, label: "LinkedIn", url: "https://www.linkedin.com/in/mohd-usama-khan-8bb400165/" },
     { icon: <Instagram className="w-5 h-5" />, label: "Instagram", url: "https://instagram.com/YOUR_USERNAME" },
     { icon: <Youtube className="w-5 h-5" />, label: "YouTube", url: "https://youtube.com/@YOUR_CHANNEL" },
   ];

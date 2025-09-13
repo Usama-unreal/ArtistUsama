@@ -19,53 +19,55 @@ interface SkillCategory {
 
 const skillCategories: SkillCategory[] = [
   {
-    id: "3d",
-    title: "3D & Modeling",
+    id: "unreal",
+    title: "Unreal Engine",
     icon: <Cpu className="w-6 h-6" />,
     skills: [
-      { name: "Blender", level: 95, category: "3D Software", description: "Advanced modeling, sculpting, and rendering" },
-      { name: "Cinema 4D", level: 90, category: "3D Software", description: "Motion graphics and procedural workflows" },
-      { name: "Houdini", level: 85, category: "3D Software", description: "Procedural modeling and VFX simulations" },
-      { name: "3ds Max", level: 80, category: "3D Software", description: "Architectural visualization and modeling" },
+      { name: "Unreal Engine", level: 95, category: "Real-time Engine", description: "Advanced real-time rendering and interactive experiences" },
+      { name: "Blueprint Visual Scripting", level: 90, category: "Unreal", description: "Visual programming for interactive systems" },
+      { name: "Lumen Global Illumination", level: 88, category: "Unreal", description: "Dynamic global illumination system" },
+      { name: "Path Tracing", level: 85, category: "Unreal", description: "Real-time ray tracing and photorealistic lighting" },
+      { name: "Level Design", level: 90, category: "Unreal", description: "Environment design and world building" },
+      { name: "Landscape & PCG", level: 85, category: "Unreal", description: "Procedural content generation and terrain" },
     ],
   },
   {
-    id: "vfx",
-    title: "VFX & Compositing", 
+    id: "programming",
+    title: "Programming & Development", 
     icon: <Zap className="w-6 h-6" />,
     skills: [
-      { name: "Nuke", level: 90, category: "Compositing", description: "Node-based compositing and VFX work" },
-      { name: "After Effects", level: 95, category: "Motion Graphics", description: "Motion graphics and post-production" },
-      { name: "DaVinci Resolve", level: 75, category: "Color", description: "Color grading and finishing" },
-      { name: "Fusion", level: 70, category: "Compositing", description: "3D compositing and motion graphics" },
+      { name: "C++", level: 85, category: "Programming", description: "Unreal Engine optimization and custom development" },
+      { name: "Python", level: 80, category: "Programming", description: "Automation, scripting and pipeline development" },
+      { name: "SQL Database", level: 75, category: "Database", description: "Data management and backend integration" },
+      { name: "VR Development", level: 90, category: "Immersive Tech", description: "Virtual reality experiences and interactions" },
     ],
   },
   {
-    id: "rendering",
-    title: "Rendering & Lighting",
+    id: "3d-tools",
+    title: "3D & Visualization",
     icon: <Palette className="w-6 h-6" />,
     skills: [
-      { name: "V-Ray", level: 90, category: "Renderer", description: "Photorealistic rendering and lighting" },
-      { name: "Octane", level: 85, category: "Renderer", description: "GPU-accelerated rendering workflows" },
-      { name: "Corona", level: 80, category: "Renderer", description: "Architectural and product visualization" },
-      { name: "Cycles", level: 88, category: "Renderer", description: "Blender's path-tracing renderer" },
+      { name: "3ds Max", level: 88, category: "3D Software", description: "Professional modeling and animation" },
+      { name: "Corona Renderer", level: 90, category: "Renderer", description: "Photorealistic architectural visualization" },
+      { name: "V-Ray", level: 85, category: "Renderer", description: "Advanced lighting and material workflows" },
+      { name: "Houdini", level: 65, category: "3D Software", description: "Procedural modeling and VFX (basic level)" },
     ],
   },
   {
-    id: "pipeline",
-    title: "Pipeline & Tools",
+    id: "post-production",
+    title: "Post-Production",
     icon: <Film className="w-6 h-6" />,
     skills: [
-      { name: "Python", level: 85, category: "Scripting", description: "Automation and pipeline tools" },
-      { name: "Photoshop", level: 90, category: "2D", description: "Texture work and post-processing" },
-      { name: "Substance Suite", level: 80, category: "Texturing", description: "PBR material creation and painting" },
-      { name: "Unreal Engine", level: 75, category: "Real-time", description: "Real-time rendering and virtual production" },
+      { name: "DaVinci Resolve", level: 75, category: "Color & Editing", description: "Color grading and video editing" },
+      { name: "Nuke", level: 70, category: "Compositing", description: "Node-based compositing workflows" },
+      { name: "Walkthrough Creation", level: 95, category: "Visualization", description: "Exterior and interior architectural walkthroughs" },
+      { name: "Interactive Experiences", level: 92, category: "Immersive", description: "User-driven interactive presentations" },
     ],
   },
 ];
 
 export default function SkillsShowcase() {
-  const [activeCategory, setActiveCategory] = useState("3d");
+  const [activeCategory, setActiveCategory] = useState("unreal");
   const [animatedSkills, setAnimatedSkills] = useState<Set<string>>(new Set());
   const sectionRef = useRef<HTMLDivElement>(null);
   const [isInView, setIsInView] = useState(false);

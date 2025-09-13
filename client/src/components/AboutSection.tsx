@@ -9,18 +9,20 @@ export default function AboutSection() {
   const sectionRef = useRef<HTMLDivElement>(null);
 
   const achievements = [
-    { icon: <Award className="w-5 h-5" />, label: "Award-Winning Projects", count: "12+" },
-    { icon: <Users className="w-5 h-5" />, label: "Collaborative Teams", count: "25+" },
-    { icon: <Calendar className="w-5 h-5" />, label: "Years in Industry", count: "8+" },
+    { icon: <Award className="w-5 h-5" />, label: "Freelance Projects", count: "50+" },
+    { icon: <Users className="w-5 h-5" />, label: "VR Experiences", count: "15+" },
+    { icon: <Calendar className="w-5 h-5" />, label: "Years in Industry", count: "6+" },
   ];
 
   const specializations = [
-    "Architectural Visualization",
-    "Cinematic VFX",
-    "Motion Graphics",
-    "Product Visualization", 
-    "Virtual Production",
-    "Real-time Rendering",
+    "Unreal Engine Development",
+    "VR & Immersive Experiences",
+    "3D Walkthroughs",
+    "Level Design & Landscapes", 
+    "Blueprint Programming",
+    "Real-time Ray Tracing",
+    "C++ & Python Integration",
+    "Path Tracing & Lumen",
   ];
 
   useEffect(() => {
@@ -63,7 +65,7 @@ export default function AboutSection() {
               <div className="aspect-[3/4] relative overflow-hidden rounded-lg bg-gradient-to-br from-primary/20 to-primary/5">
                 <img 
                   src={profileImage}
-                  alt="Alex Render - 3D Visualizer & VFX Artist"
+                  alt="Mohd Usama Khan - Unreal Engine Artist"
                   className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-background/40 to-transparent" />
@@ -103,31 +105,31 @@ export default function AboutSection() {
           }`}>
             <div>
               <h2 className="text-5xl md:text-6xl font-display font-bold mb-6 bg-gradient-to-r from-primary to-primary/60 bg-clip-text text-transparent">
-                Creative Vision
+                Unreal Expertise
               </h2>
               <p className="text-xl text-muted-foreground mb-6 leading-relaxed">
-                Crafting Visual Stories That Inspire
+                Creating Immersive Digital Experiences
               </p>
             </div>
 
             <div className="space-y-6 text-foreground/90 leading-relaxed">
               <p>
-                My journey in 3D visualization and VFX began with a simple fascination: 
-                <span className="text-primary font-medium"> bringing impossible worlds to life</span>. 
-                Over eight years, I've honed my craft across architectural visualization, 
-                cinematic VFX, and cutting-edge motion graphics.
+                I'm an <span className="text-primary font-medium">Unreal Engine Artist</span> with 6 years of specialized experience 
+                in creating immersive digital experiences. My expertise lies in leveraging Unreal Engine's 
+                cutting-edge capabilities to build interactive walkthroughs, VR experiences, and real-time visualizations.
               </p>
               
               <p>
-                I believe every pixel tells a story. Whether it's revealing the warmth of natural light 
-                in an unbuilt space or orchestrating explosive particle systems that defy physics, 
-                my work bridges the gap between imagination and reality.
+                I combine technical programming skills in <span className="text-primary font-medium">C++ and Python</span> with artistic vision 
+                to create optimized, interactive projects. My knowledge extends to advanced Unreal features like 
+                Lumen global illumination, Path Tracing, Blueprint visual scripting, and Procedural Content Generation (PCG).
               </p>
 
               <p>
-                Collaboration fuels my creativity. I've worked with visionary architects, 
-                bold filmmakers, and innovative brands to create experiences that not only look stunning 
-                but evoke genuine emotion and drive meaningful results.
+                From exterior architectural walkthroughs to complex interior visualizations, I've delivered 
+                numerous freelance projects that showcase both technical excellence and visual storytelling. 
+                I also work with traditional 3D tools like <span className="text-primary font-medium">3ds Max, Corona, and V-Ray</span>, 
+                along with compositing knowledge in DaVinci Resolve and Nuke.
               </p>
             </div>
 
@@ -174,8 +176,8 @@ export default function AboutSection() {
 
             {/* Quote */}
             <blockquote className="border-l-4 border-primary pl-6 italic text-muted-foreground">
-              "The best 3D work doesn't just showcase technical skill—it tells a story that resonates 
-              long after the final render."
+              "Real-time rendering isn't just about speed—it's about creating interactive experiences 
+              that allow users to explore and connect with digital worlds."
             </blockquote>
           </div>
         </div>

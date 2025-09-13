@@ -13,7 +13,7 @@ export default function HeroSection({ onExploreClick, onPlayReelClick }: HeroSec
   const [displayedText, setDisplayedText] = useState("");
   const [showCursor, setShowCursor] = useState(true);
   
-  const fullText = "3D Visualizer & VFX Artist";
+  const fullText = "Unreal Engine Artist & VR Developer";
 
   useEffect(() => {
     let timeout: NodeJS.Timeout;
@@ -78,7 +78,7 @@ export default function HeroSection({ onExploreClick, onPlayReelClick }: HeroSec
       <div className="relative z-10 text-center max-w-4xl mx-auto px-4">
         <div className="mb-8">
           <h1 className="text-6xl md:text-8xl font-display font-bold mb-4 bg-gradient-to-r from-foreground to-foreground/60 bg-clip-text text-transparent">
-            ALEX RENDER
+            USAMA KHAN
           </h1>
           
           <div className="text-2xl md:text-4xl font-sans font-light text-primary mb-6 min-h-[3rem]">
@@ -87,8 +87,8 @@ export default function HeroSection({ onExploreClick, onPlayReelClick }: HeroSec
           </div>
           
           <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto leading-relaxed">
-            Bringing imagination to life through cutting-edge 3D visualization, 
-            cinematic VFX, and immersive digital experiences that blur the lines between reality and art.
+            Crafting immersive digital worlds through Unreal Engine expertise, 
+            interactive walkthroughs, and cutting-edge VR experiences that bridge imagination and reality.
           </p>
         </div>
 
