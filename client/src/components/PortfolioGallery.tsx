@@ -62,7 +62,7 @@ const portfolioItems: PortfolioItem[] = [
   {
     id: "3",
     title: "Club House Animation Walkthrough",
-    category: "Exterior Animation",
+    category: "Exterior Visualization",
     image: "/clubhouse_exterior_v2.jpg",
     videoSrc: "/clubhouse_animation.mp4",
     description: "Cinematic exterior walkthrough showcasing club house architecture with dynamic camera movement",
@@ -73,7 +73,7 @@ const portfolioItems: PortfolioItem[] = [
   {
     id: "4",
     title: "Interactive Kitchen Walkthrough",
-    category: "Interior Animation", 
+    category: "Interior Visualization", 
     image: "/walkthrough_01.gif",
     videoSrc: "/walkthrough_01.gif",
     description: "Immersive animated walkthrough showcasing modern kitchen design with interactive elements",
@@ -84,7 +84,7 @@ const portfolioItems: PortfolioItem[] = [
   {
     id: "5",
     title: "Exhibition Stall Design",
-    category: "Commercial Visualization",
+    category: "Interior Visualization",
     image: "/interior_render_01.png",
     videoSrc: "/exhibition_stall.mov",
     description: "Professional exhibition stall design with modern display systems and interactive presentation areas",
@@ -95,7 +95,7 @@ const portfolioItems: PortfolioItem[] = [
   {
     id: "6",
     title: "Modern Living Room Visualization",
-    category: "Interior Design",
+    category: "Interior Visualization",
     image: "/interior_render_02.png",
     description: "Luxurious living room with premium materials, perfect lighting setup and contemporary furniture arrangement",
     tools: ["3ds Max", "Corona Renderer", "Photoshop"],
@@ -105,7 +105,7 @@ const portfolioItems: PortfolioItem[] = [
   {
     id: "7",
     title: "Drawing Room Interactive Tour",
-    category: "Interior Animation",
+    category: "Interior Visualization",
     image: "/walkthrough_03.gif",
     videoSrc: "/walkthrough_03.gif",
     description: "High-quality 4K drawing room walkthrough with detailed material work and lighting",
@@ -116,7 +116,7 @@ const portfolioItems: PortfolioItem[] = [
   {
     id: "8",
     title: "Office Space Interior",
-    category: "Interior Design",
+    category: "Interior Visualization",
     image: "/interior_render_03.png",
     description: "Professional office interior with modern workspace design and natural lighting",
     tools: ["3ds Max", "V-Ray", "Corona"],
@@ -214,7 +214,7 @@ const portfolioItems: PortfolioItem[] = [
   {
     id: "16",
     title: "Full Film Export",
-    category: "Film Exports",
+    category: "Automotive Visualization",
     image: "https://img.youtube.com/vi/Fnc6f0Fx-Ts/hqdefault.jpg",
     youtubeUrl: "https://www.youtube.com/watch?v=Fnc6f0Fx-Ts",
     description: "Complete film production exported directly from Unreal Engine, showcasing team collaboration and full pipeline workflow",
@@ -227,7 +227,7 @@ const portfolioItems: PortfolioItem[] = [
   {
     id: "17",
     title: "Interior Design Walkthrough", 
-    category: "Interior Animation",
+    category: "Interior Visualization",
     image: "https://img.youtube.com/vi/peBpptyGZmI/hqdefault.jpg",
     youtubeUrl: "https://www.youtube.com/watch?v=peBpptyGZmI",
     description: "High-quality interior design walkthrough showcasing residential space with detailed material work and lighting",
@@ -239,7 +239,7 @@ const portfolioItems: PortfolioItem[] = [
   {
     id: "18",
     title: "Here (2024) - Hollywood Film",
-    category: "Film Exports",
+    category: "Commercial Advertisements",
     image: "https://img.youtube.com/vi/Yxzbjl5WZ5E/hqdefault.jpg",
     youtubeUrl: "https://www.youtube.com/watch?v=Yxzbjl5WZ5E",
     description: "Visual Effects work on major Hollywood film 'Here' directed by Robert Zemeckis, starring Tom Hanks and Robin Wright. Contributed to VFX pipeline using Unreal Engine for this generational drama",
@@ -250,7 +250,7 @@ const portfolioItems: PortfolioItem[] = [
   },
 ];
 
-const categories = ["All", "Exterior Visualization", "Interior Design", "Exterior Animation", "Interior Animation", "Commercial Visualization", "Music Videos", "Commercial Advertisements", "Automotive Visualization", "Film Exports"];
+const categories = ["All", "Exterior Visualization", "Interior Visualization", "Music Videos", "Commercial Advertisements", "Automotive Visualization"];
 
 export default function PortfolioGallery({ onItemClick }: PortfolioGalleryProps) {
   const [activeCategory, setActiveCategory] = useState("All");
