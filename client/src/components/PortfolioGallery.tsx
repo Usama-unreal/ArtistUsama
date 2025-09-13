@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Badge } from "@/components/ui/badge";
-import { ExternalLink, Play, Maximize } from "lucide-react";
+import { Dialog, DialogContent, DialogHeader, DialogTitle } from "@/components/ui/dialog";
+import { ExternalLink, Play, Maximize, X } from "lucide-react";
 import MagneticButton from "./MagneticButton";
 // Real portfolio images from user's actual work
 
@@ -9,6 +10,7 @@ interface PortfolioItem {
   title: string;
   category: string;
   image: string;
+  videoSrc?: string;
   description: string;
   tools: string[];
   year: string;
@@ -45,6 +47,7 @@ const portfolioItems: PortfolioItem[] = [
     title: "Club House Animation Walkthrough",
     category: "Exterior Animation",
     image: "/clubhouse_exterior_v2.jpg",
+    videoSrc: "/clubhouse_animation.mp4",
     description: "Cinematic exterior walkthrough showcasing club house architecture with dynamic camera movement",
     tools: ["Unreal Engine", "Sequencer", "Lumen"],
     year: "2024",
@@ -55,6 +58,7 @@ const portfolioItems: PortfolioItem[] = [
     title: "Interactive Kitchen Walkthrough",
     category: "Interior Animation", 
     image: "/walkthrough_01.gif",
+    videoSrc: "/walkthrough_01.gif",
     description: "Immersive animated walkthrough showcasing modern kitchen design with interactive elements",
     tools: ["Unreal Engine", "3ds Max", "Blueprint"],
     year: "2024",
@@ -65,6 +69,7 @@ const portfolioItems: PortfolioItem[] = [
     title: "Exhibition Stall Design",
     category: "Commercial Visualization",
     image: "/interior_render_01.png",
+    videoSrc: "/exhibition_stall.mov",
     description: "Professional exhibition stall design with modern display systems and interactive presentation areas",
     tools: ["Unreal Engine", "3ds Max", "V-Ray"],
     year: "2024",
@@ -85,6 +90,7 @@ const portfolioItems: PortfolioItem[] = [
     title: "Drawing Room Interactive Tour",
     category: "Interior Animation",
     image: "/walkthrough_03.gif",
+    videoSrc: "/walkthrough_03.gif",
     description: "High-quality 4K drawing room walkthrough with detailed material work and lighting",
     tools: ["Unreal Engine", "Path Tracing", "DaVinci Resolve"],
     year: "2024",
@@ -107,6 +113,8 @@ const categories = ["All", "Exterior Visualization", "Interior Design", "Exterio
 export default function PortfolioGallery({ onItemClick }: PortfolioGalleryProps) {
   const [activeCategory, setActiveCategory] = useState("All");
   const [hoveredItem, setHoveredItem] = useState<string | null>(null);
+  const [selectedItem, setSelectedItem] = useState<PortfolioItem | null>(null);
+  const [showModal, setShowModal] = useState(false);
 
   const filteredItems = activeCategory === "All" 
     ? portfolioItems 
@@ -120,6 +128,18 @@ export default function PortfolioGallery({ onItemClick }: PortfolioGalleryProps)
   const handleItemClick = (item: PortfolioItem) => {
     console.log(`Clicked portfolio item: ${item.title}`);
     onItemClick?.(item);
+  };
+
+  const handleViewClick = (item: PortfolioItem, e: React.MouseEvent) => {
+    e.stopPropagation();
+    setSelectedItem(item);
+    setShowModal(true);
+  };
+
+  const handleDetailsClick = (item: PortfolioItem, e: React.MouseEvent) => {
+    e.stopPropagation();
+    setSelectedItem(item);
+    setShowModal(true);
   };
 
   return (
@@ -189,11 +209,23 @@ export default function PortfolioGallery({ onItemClick }: PortfolioGalleryProps)
                   hoveredItem === item.id ? "opacity-100 scale-100" : "opacity-0 scale-95"
                 }`}>
                   <div className="flex gap-3">
-                    <MagneticButton size="sm" variant="secondary" intensity={20}>
+                    <MagneticButton 
+                      size="sm" 
+                      variant="secondary" 
+                      intensity={20}
+                      onClick={(e) => handleViewClick(item, e)}
+                      data-testid={`button-view-${item.id}`}
+                    >
                       <Maximize className="w-4 h-4 mr-2" />
                       View
                     </MagneticButton>
-                    <MagneticButton size="sm" variant="outline" intensity={20}>
+                    <MagneticButton 
+                      size="sm" 
+                      variant="outline" 
+                      intensity={20}
+                      onClick={(e) => handleDetailsClick(item, e)}
+                      data-testid={`button-details-${item.id}`}
+                    >
                       <ExternalLink className="w-4 h-4 mr-2" />
                       Details
                     </MagneticButton>
@@ -236,6 +268,93 @@ export default function PortfolioGallery({ onItemClick }: PortfolioGalleryProps)
           </MagneticButton>
         </div>
       </div>
+
+      {/* Media Viewer Modal */}
+      <Dialog open={showModal} onOpenChange={setShowModal}>
+        <DialogContent className="max-w-4xl w-full">
+          {selectedItem && (
+            <>
+              <DialogHeader>
+                <DialogTitle className="text-2xl font-bold">{selectedItem.title}</DialogTitle>
+              </DialogHeader>
+              
+              {/* Media Content */}
+              <div className="space-y-6">
+                {selectedItem.type === "video" && selectedItem.videoSrc ? (
+                  selectedItem.videoSrc.endsWith('.gif') ? (
+                    <div className="relative aspect-video rounded-lg overflow-hidden">
+                      <img 
+                        src={selectedItem.videoSrc}
+                        alt={selectedItem.title}
+                        className="w-full h-full object-cover"
+                      />
+                    </div>
+                  ) : (
+                    <div className="relative aspect-video rounded-lg overflow-hidden">
+                      <video 
+                        src={selectedItem.videoSrc}
+                        poster={selectedItem.image}
+                        controls
+                        muted
+                        autoPlay
+                        className="w-full h-full object-cover"
+                        data-testid={`video-${selectedItem.id}`}
+                      />
+                    </div>
+                  )
+                ) : (
+                  <div className="relative aspect-video rounded-lg overflow-hidden">
+                    <img 
+                      src={selectedItem.image}
+                      alt={selectedItem.title}
+                      className="w-full h-full object-cover"
+                    />
+                  </div>
+                )}
+
+                {/* Project Details */}
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                  <div>
+                    <h3 className="text-lg font-semibold mb-3">Project Details</h3>
+                    <div className="space-y-2">
+                      <div className="flex justify-between">
+                        <span className="text-muted-foreground">Category:</span>
+                        <Badge variant="secondary">{selectedItem.category}</Badge>
+                      </div>
+                      <div className="flex justify-between">
+                        <span className="text-muted-foreground">Year:</span>
+                        <span>{selectedItem.year}</span>
+                      </div>
+                      <div className="flex justify-between">
+                        <span className="text-muted-foreground">Type:</span>
+                        <span className="capitalize">{selectedItem.type}</span>
+                      </div>
+                    </div>
+                  </div>
+                  
+                  <div>
+                    <h3 className="text-lg font-semibold mb-3">Tools Used</h3>
+                    <div className="flex flex-wrap gap-2">
+                      {selectedItem.tools.map((tool) => (
+                        <Badge key={tool} variant="outline">
+                          {tool}
+                        </Badge>
+                      ))}
+                    </div>
+                  </div>
+                </div>
+
+                <div>
+                  <h3 className="text-lg font-semibold mb-3">Description</h3>
+                  <p className="text-muted-foreground leading-relaxed">
+                    {selectedItem.description}
+                  </p>
+                </div>
+              </div>
+            </>
+          )}
+        </DialogContent>
+      </Dialog>
     </section>
   );
 }
