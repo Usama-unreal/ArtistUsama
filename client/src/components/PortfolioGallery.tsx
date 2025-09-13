@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Badge } from "@/components/ui/badge";
 import { Dialog, DialogContent, DialogHeader, DialogTitle } from "@/components/ui/dialog";
-import { ExternalLink, Play, Maximize, X } from "lucide-react";
+import { ExternalLink, Play, Maximize, X, Home, Car, Music, Film, Palette, Building2 } from "lucide-react";
 import MagneticButton from "./MagneticButton";
 // Real portfolio images from user's actual work
 
@@ -17,6 +17,7 @@ interface PortfolioItem {
   year: string;
   type: "image" | "video" | "youtube";
   client?: string;
+  imdbLink?: string;
 }
 
 interface PortfolioGalleryProps {
@@ -132,15 +133,15 @@ const portfolioItems: PortfolioItem[] = [
   // Music Videos
   {
     id: "9",
-    title: "Bollywood Music Video - Virtual Production",
+    title: "Bollywood Ved Movie Music Video",
     category: "Music Videos",
     image: "https://img.youtube.com/vi/tlunj_2Wojo/hqdefault.jpg",
     youtubeUrl: "https://www.youtube.com/watch?v=tlunj_2Wojo",
-    description: "Groundbreaking virtual production for major Bollywood release featuring fully CG environments, advanced particle systems, and real-time motion capture integration. Achieved 10M+ views in first month.",
+    description: "Groundbreaking virtual production for major Bollywood Ved Movie featuring fully CG environments, advanced particle systems, and real-time motion capture integration. Achieved massive viewership and critical acclaim.",
     tools: ["Unreal Engine 5", "Virtual Production", "Motion Capture", "Niagara FX", "Live Link"],
     year: "2024",
     type: "youtube",
-    client: "Major Bollywood Production House"
+    client: "Ved Movie Production House"
   },
   {
     id: "10", 
@@ -156,15 +157,15 @@ const portfolioItems: PortfolioItem[] = [
   },
   {
     id: "11",
-    title: "Brand Campaign - Virtual Studio Production",
+    title: "LG Brand Campaign Music Video",
     category: "Music Videos", 
     image: "https://img.youtube.com/vi/ap9OzZvGgP0/hqdefault.jpg",
     youtubeUrl: "https://www.youtube.com/watch?v=ap9OzZvGgP0",
-    description: "Innovative brand campaign featuring fully virtual studio environments, dynamic lighting systems, and seamless product integration. Reduced production costs by 60% while achieving premium visual quality.",
+    description: "Premium brand campaign music video for LG featuring innovative virtual studio environments, dynamic lighting systems, and seamless product integration. Reduced production costs by 60% while achieving premium visual quality.",
     tools: ["Unreal Engine 5", "Virtual Production", "LED Wall Integration", "Product Visualization"],
     year: "2023",
     type: "youtube",
-    client: "International FMCG Brand"
+    client: "LG Global Marketing"
   },
   // Commercial Advertisements
   {
@@ -219,15 +220,15 @@ const portfolioItems: PortfolioItem[] = [
   // Film Exports
   {
     id: "16",
-    title: "Full Film Export",
+    title: "Tata Altroz Racer Commercial",
     category: "Automotive Visualization",
     image: "https://img.youtube.com/vi/Fnc6f0Fx-Ts/hqdefault.jpg",
     youtubeUrl: "https://www.youtube.com/watch?v=Fnc6f0Fx-Ts",
-    description: "Complete film production exported directly from Unreal Engine, showcasing team collaboration and full pipeline workflow",
-    tools: ["Unreal Engine", "Film Export", "Team Collaboration", "Full Pipeline"],
-    year: "2024", 
+    description: "High-performance commercial for Tata Altroz Racer featuring dynamic vehicle choreography, racing environments, and adrenaline-pumping visuals. Showcased the sport variant's capabilities through cinematic storytelling.",
+    tools: ["Unreal Engine 5", "Vehicle Dynamics", "Racing Simulation", "Cinematic Rendering"],
+    year: "2023", 
     type: "youtube",
-    client: "Film Production"
+    client: "Tata Motors - Performance Division"
   },
   // Additional Interior Project
   {
@@ -244,19 +245,53 @@ const portfolioItems: PortfolioItem[] = [
   // Hollywood Film Credit
   {
     id: "18",
-    title: "Here (2024) - Major Hollywood VFX",
+    title: "LG OLED Commercial",
     category: "Commercial Advertisements",
     image: "https://img.youtube.com/vi/Yxzbjl5WZ5E/hqdefault.jpg",
     youtubeUrl: "https://www.youtube.com/watch?v=Yxzbjl5WZ5E",
-    description: "Visual Effects Artist for major Hollywood production 'Here' directed by Robert Zemeckis, starring Tom Hanks and Robin Wright. Contributed to complex de-aging sequences and environment extensions. Listed in official IMDB credits among 664 VFX professionals.",
-    tools: ["Unreal Engine", "Visual Effects", "Film Pipeline", "Hollywood Production"],
-    year: "2024",
+    description: "Premium commercial campaign for LG OLED displays featuring cutting-edge visual storytelling, photorealistic product visualization, and immersive environments that showcase OLED's superior picture quality and design aesthetics.",
+    tools: ["Unreal Engine 5", "Product Visualization", "HDR Rendering", "Motion Graphics"],
+    year: "2023",
     type: "youtube",
-    client: "Sony Pictures / Miramax"
+    client: "LG Electronics Global"
   },
+  // Hollywood Film Credit
+  {
+    id: "19",
+    title: "Here (2024) - Hollywood Film Credit",
+    category: "Commercial Advertisements",
+    image: "https://m.media-amazon.com/images/M/MV5BYWQ5ZDQ5YWQtMThiMS00MGM4LTk2NjktYTllYzg2NTRiNTMxXkEyXkFqcGc@._V1_QL75_UX190_CR0,2,190,281_.jpg",
+    description: "Official IMDB credit as Visual Effects Artist for major Hollywood production 'Here' (2024) directed by Robert Zemeckis, starring Tom Hanks and Robin Wright. Contributed to complex de-aging sequences, environment extensions, and photorealistic CG elements. Listed among 664 VFX professionals in this $50M+ Forrest Gump reunion film.",
+    tools: ["Unreal Engine", "Visual Effects", "De-aging Technology", "Environment Extensions", "Hollywood Pipeline"],
+    year: "2024",
+    type: "image",
+    client: "Sony Pictures / Miramax",
+    imdbLink: "https://www.imdb.com/title/tt18272208/"
+  }
 ];
 
 const categories = ["All", "Exterior Visualization", "Interior Visualization", "Music Videos", "Commercial Advertisements", "Automotive Visualization"];
+
+// Category icon mapping for animated logos
+const categoryIcons: Record<string, React.ElementType> = {
+  "All": Palette,
+  "Exterior Visualization": Building2,
+  "Interior Visualization": Home,
+  "Music Videos": Music,
+  "Commercial Advertisements": Film,
+  "Automotive Visualization": Car
+};
+
+// Animated category icon component
+const AnimatedCategoryIcon = ({ icon: Icon, isActive }: { icon: React.ElementType, isActive: boolean }) => (
+  <div className={`mr-2 transition-all duration-300 ${
+    isActive 
+      ? 'scale-110 text-purple-400 animate-pulse'
+      : 'scale-100 text-gray-500 dark:text-gray-400'
+  }`}>
+    <Icon size={16} className="animate-bounce" style={{ animationDuration: '2s' }} />
+  </div>
+);
 
 export default function PortfolioGallery({ onItemClick }: PortfolioGalleryProps) {
   const [activeCategory, setActiveCategory] = useState("All");
@@ -303,18 +338,23 @@ export default function PortfolioGallery({ onItemClick }: PortfolioGalleryProps)
 
         {/* Category Filters */}
         <div className="flex flex-wrap justify-center gap-4 mb-12">
-          {categories.map((category) => (
-            <MagneticButton
-              key={category}
-              variant={activeCategory === category ? "default" : "outline"}
-              onClick={() => handleCategoryClick(category)}
-              className="px-6 py-2"
-              data-testid={`filter-${category.toLowerCase().replace(" ", "-")}`}
-              intensity={25}
-            >
-              {category}
-            </MagneticButton>
-          ))}
+          {categories.map((category) => {
+            const IconComponent = categoryIcons[category] || Palette;
+            const isActive = activeCategory === category;
+            return (
+              <MagneticButton
+                key={category}
+                variant={isActive ? "default" : "outline"}
+                onClick={() => handleCategoryClick(category)}
+                className="px-6 py-2 flex items-center"
+                data-testid={`filter-${category.toLowerCase().replace(" ", "-")}`}
+                intensity={25}
+              >
+                <AnimatedCategoryIcon icon={IconComponent} isActive={isActive} />
+                {category}
+              </MagneticButton>
+            );
+          })}
         </div>
 
         {/* Portfolio Grid */}
