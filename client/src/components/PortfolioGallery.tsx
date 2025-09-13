@@ -11,15 +11,32 @@ interface PortfolioItem {
   category: string;
   image: string;
   videoSrc?: string;
+  youtubeUrl?: string;
   description: string;
   tools: string[];
   year: string;
-  type: "image" | "video";
+  type: "image" | "video" | "youtube";
+  client?: string;
 }
 
 interface PortfolioGalleryProps {
   onItemClick?: (item: PortfolioItem) => void;
 }
+
+// Helper function to convert YouTube URLs to embed format
+const getYoutubeEmbedUrl = (url: string) => {
+  // Handle standard youtube.com/watch?v= URLs
+  if (url.includes('watch?v=')) {
+    return url.replace('watch?v=', 'embed/');
+  }
+  // Handle youtu.be short URLs
+  if (url.includes('youtu.be/')) {
+    const videoId = url.split('youtu.be/')[1].split('?')[0];
+    return `https://www.youtube.com/embed/${videoId}`;
+  }
+  // Return as-is if already an embed URL or unknown format
+  return url;
+};
 
 const portfolioItems: PortfolioItem[] = [
   {
@@ -106,9 +123,121 @@ const portfolioItems: PortfolioItem[] = [
     year: "2023",
     type: "image",
   },
+  // Music Videos
+  {
+    id: "9",
+    title: "Music Video Production",
+    category: "Music Videos",
+    image: "https://img.youtube.com/vi/tlunj_2Wojo/hqdefault.jpg",
+    youtubeUrl: "https://www.youtube.com/watch?v=tlunj_2Wojo",
+    description: "Complete music video production using Unreal Engine with custom virtual sets, lighting, and real-time rendering",
+    tools: ["Unreal Engine", "Virtual Sets", "Real-time Rendering"],
+    year: "2024",
+    type: "youtube",
+    client: "Music Artist"
+  },
+  {
+    id: "10", 
+    title: "Music Video VFX",
+    category: "Music Videos",
+    image: "https://img.youtube.com/vi/b9ydYS_rGfM/hqdefault.jpg",
+    youtubeUrl: "https://www.youtube.com/watch?v=b9ydYS_rGfM",
+    description: "Advanced VFX work for music video using Unreal Engine's particle systems and post-processing effects",
+    tools: ["Unreal Engine", "VFX", "Particle Systems", "Post Processing"],
+    year: "2024",
+    type: "youtube",
+    client: "Music Artist"
+  },
+  {
+    id: "11",
+    title: "Advertisement Music Video Set",
+    category: "Music Videos", 
+    image: "https://img.youtube.com/vi/ap9OzZvGgP0/hqdefault.jpg",
+    youtubeUrl: "https://www.youtube.com/watch?v=ap9OzZvGgP0",
+    description: "Complete virtual set design and production for advertisement music video, entirely created in Unreal Engine",
+    tools: ["Unreal Engine", "Virtual Production", "Set Design"],
+    year: "2024",
+    type: "youtube",
+    client: "Commercial Brand"
+  },
+  // Commercial Advertisements
+  {
+    id: "12",
+    title: "Philips OneBlade Commercial",
+    category: "Commercial Advertisements",
+    image: "https://img.youtube.com/vi/F_RO_p6fvp4/hqdefault.jpg",
+    youtubeUrl: "https://www.youtube.com/watch?v=F_RO_p6fvp4",
+    description: "Professional commercial production for Philips OneBlade featuring product visualization and motion graphics",
+    tools: ["Unreal Engine", "Product Visualization", "Motion Graphics"],
+    year: "2024",
+    type: "youtube",
+    client: "Philips"
+  },
+  // Automotive Visualization  
+  {
+    id: "13",
+    title: "Blue Energy Truck Visualization",
+    category: "Automotive Visualization",
+    image: "https://img.youtube.com/vi/p-UtHSIX_YI/hqdefault.jpg", 
+    youtubeUrl: "https://www.youtube.com/watch?v=p-UtHSIX_YI",
+    description: "Freelance automotive visualization project for Blue Energy Truck featuring detailed vehicle modeling and animation",
+    tools: ["Unreal Engine", "Automotive Modeling", "Real-time Rendering"],
+    year: "2024",
+    type: "youtube",
+    client: "Blue Energy"
+  },
+  {
+    id: "14",
+    title: "Tata Nexon Campaign",
+    category: "Automotive Visualization",
+    image: "https://img.youtube.com/vi/d444IQ9IEE8/hqdefault.jpg",
+    youtubeUrl: "https://www.youtube.com/watch?v=d444IQ9IEE8", 
+    description: "Team collaboration project for Tata Nexon marketing campaign with cinematic vehicle presentation",
+    tools: ["Unreal Engine", "Team Collaboration", "Cinematic Rendering"],
+    year: "2024",
+    type: "youtube", 
+    client: "Tata Motors"
+  },
+  {
+    id: "15",
+    title: "Tata Automotive Project",
+    category: "Automotive Visualization",
+    image: "https://img.youtube.com/vi/9S5wU61YEvs/hqdefault.jpg",
+    youtubeUrl: "https://www.youtube.com/watch?v=9S5wU61YEvs",
+    description: "Freelance automotive visualization project for Tata Motors showcasing vehicle design and performance",
+    tools: ["Unreal Engine", "Vehicle Design", "Performance Visualization"], 
+    year: "2024",
+    type: "youtube",
+    client: "Tata Motors"
+  },
+  // Film Exports
+  {
+    id: "16",
+    title: "Full Film Export",
+    category: "Film Exports",
+    image: "https://img.youtube.com/vi/Fnc6f0Fx-Ts/hqdefault.jpg",
+    youtubeUrl: "https://www.youtube.com/watch?v=Fnc6f0Fx-Ts",
+    description: "Complete film production exported directly from Unreal Engine, showcasing team collaboration and full pipeline workflow",
+    tools: ["Unreal Engine", "Film Export", "Team Collaboration", "Full Pipeline"],
+    year: "2024", 
+    type: "youtube",
+    client: "Film Production"
+  },
+  // Additional Interior Project
+  {
+    id: "17",
+    title: "Interior Design Walkthrough", 
+    category: "Interior Animation",
+    image: "https://img.youtube.com/vi/peBpptyGZmI/hqdefault.jpg",
+    youtubeUrl: "https://www.youtube.com/watch?v=peBpptyGZmI",
+    description: "High-quality interior design walkthrough showcasing residential space with detailed material work and lighting",
+    tools: ["Unreal Engine", "Interior Design", "Walkthrough Animation"],
+    year: "2024",
+    type: "youtube"
+  },
 ];
 
-const categories = ["All", "Exterior Visualization", "Interior Design", "Exterior Animation", "Interior Animation", "Commercial Visualization"];
+const categories = ["All", "Exterior Visualization", "Interior Design", "Exterior Animation", "Interior Animation", "Commercial Visualization", "Music Videos", "Commercial Advertisements", "Automotive Visualization", "Film Exports"];
 
 export default function PortfolioGallery({ onItemClick }: PortfolioGalleryProps) {
   const [activeCategory, setActiveCategory] = useState("All");
@@ -130,14 +259,12 @@ export default function PortfolioGallery({ onItemClick }: PortfolioGalleryProps)
     onItemClick?.(item);
   };
 
-  const handleViewClick = (item: PortfolioItem, e: React.MouseEvent) => {
-    e.stopPropagation();
+  const handleViewClick = (item: PortfolioItem) => {
     setSelectedItem(item);
     setShowModal(true);
   };
 
-  const handleDetailsClick = (item: PortfolioItem, e: React.MouseEvent) => {
-    e.stopPropagation();
+  const handleDetailsClick = (item: PortfolioItem) => {
     setSelectedItem(item);
     setShowModal(true);
   };
@@ -151,7 +278,7 @@ export default function PortfolioGallery({ onItemClick }: PortfolioGalleryProps)
             Featured Work
           </h2>
           <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-            A curated selection of my latest projects spanning architecture, VFX, and motion graphics
+            A comprehensive showcase spanning architectural visualization, music videos, commercial advertisements, automotive projects, and film exports
           </p>
         </div>
 
@@ -196,7 +323,7 @@ export default function PortfolioGallery({ onItemClick }: PortfolioGalleryProps)
                 }`} />
 
                 {/* Play Icon for Videos */}
-                {item.type === "video" && (
+                {(item.type === "video" || item.type === "youtube") && (
                   <div className="absolute top-4 right-4">
                     <div className="bg-primary/20 backdrop-blur-sm rounded-full p-2">
                       <Play className="w-4 h-4 text-primary fill-current" />
@@ -208,12 +335,12 @@ export default function PortfolioGallery({ onItemClick }: PortfolioGalleryProps)
                 <div className={`absolute inset-0 flex items-center justify-center transition-all duration-300 ${
                   hoveredItem === item.id ? "opacity-100 scale-100" : "opacity-0 scale-95"
                 }`}>
-                  <div className="flex gap-3">
+                  <div className="flex gap-3" onClick={(e) => e.stopPropagation()}>
                     <MagneticButton 
                       size="sm" 
                       variant="secondary" 
                       intensity={20}
-                      onClick={(e) => handleViewClick(item, e)}
+                      onClick={() => handleViewClick(item)}
                       data-testid={`button-view-${item.id}`}
                     >
                       <Maximize className="w-4 h-4 mr-2" />
@@ -223,7 +350,7 @@ export default function PortfolioGallery({ onItemClick }: PortfolioGalleryProps)
                       size="sm" 
                       variant="outline" 
                       intensity={20}
-                      onClick={(e) => handleDetailsClick(item, e)}
+                      onClick={() => handleDetailsClick(item)}
                       data-testid={`button-details-${item.id}`}
                     >
                       <ExternalLink className="w-4 h-4 mr-2" />
@@ -270,7 +397,10 @@ export default function PortfolioGallery({ onItemClick }: PortfolioGalleryProps)
       </div>
 
       {/* Media Viewer Modal */}
-      <Dialog open={showModal} onOpenChange={setShowModal}>
+      <Dialog open={showModal} onOpenChange={(open) => {
+        setShowModal(open);
+        if (!open) setSelectedItem(null);
+      }}>
         <DialogContent className="max-w-4xl w-full">
           {selectedItem && (
             <>
@@ -280,7 +410,19 @@ export default function PortfolioGallery({ onItemClick }: PortfolioGalleryProps)
               
               {/* Media Content */}
               <div className="space-y-6">
-                {selectedItem.type === "video" && selectedItem.videoSrc ? (
+                {selectedItem.type === "youtube" && selectedItem.youtubeUrl ? (
+                  <div className="relative aspect-video rounded-lg overflow-hidden">
+                    <iframe
+                      src={getYoutubeEmbedUrl(selectedItem.youtubeUrl)}
+                      title={selectedItem.title}
+                      frameBorder="0"
+                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                      allowFullScreen
+                      className="w-full h-full"
+                      data-testid={`youtube-${selectedItem.id}`}
+                    />
+                  </div>
+                ) : selectedItem.type === "video" && selectedItem.videoSrc ? (
                   selectedItem.videoSrc.endsWith('.gif') ? (
                     <div className="relative aspect-video rounded-lg overflow-hidden">
                       <img 
@@ -327,8 +469,14 @@ export default function PortfolioGallery({ onItemClick }: PortfolioGalleryProps)
                       </div>
                       <div className="flex justify-between">
                         <span className="text-muted-foreground">Type:</span>
-                        <span className="capitalize">{selectedItem.type}</span>
+                        <span className="capitalize">{selectedItem.type === 'youtube' ? 'video' : selectedItem.type}</span>
                       </div>
+                      {selectedItem.client && (
+                        <div className="flex justify-between">
+                          <span className="text-muted-foreground">Client:</span>
+                          <span>{selectedItem.client}</span>
+                        </div>
+                      )}
                     </div>
                   </div>
                   
