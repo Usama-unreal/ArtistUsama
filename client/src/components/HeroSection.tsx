@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { ArrowDown, Play } from "lucide-react";
 import MagneticButton from "./MagneticButton";
 import InteractiveBackground from "./InteractiveBackground";
-import heroImage from "@assets/generated_images/Cinematic_hero_background_scene_c0874808.png";
+// Using professional image from user's actual portfolio"
 
 interface HeroSectionProps {
   onExploreClick?: () => void;
@@ -58,8 +58,8 @@ export default function HeroSection({ onExploreClick, onPlayReelClick }: HeroSec
       {/* Background Image with Overlay */}
       <div className="absolute inset-0">
         <img 
-          src={heroImage} 
-          alt="Cinematic 3D Background"
+          src="/hero_professional.jpg" 
+          alt="Professional Interior Design Showcase"
           className="w-full h-full object-cover"
         />
         <div className="absolute inset-0 bg-gradient-to-b from-background/20 via-background/40 to-background/80" />

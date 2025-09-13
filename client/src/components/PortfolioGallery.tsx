@@ -2,9 +2,7 @@ import { useState } from "react";
 import { Badge } from "@/components/ui/badge";
 import { ExternalLink, Play, Maximize } from "lucide-react";
 import MagneticButton from "./MagneticButton";
-import archRender from "@assets/generated_images/Architectural_visualization_render_sample_07099f8c.png";
-import vfxBreakdown from "@assets/generated_images/VFX_particle_explosion_breakdown_c3b9ef43.png";
-import animationFrame from "@assets/generated_images/Abstract_3D_animation_frame_d0047f68.png";
+// Real portfolio images from user's actual work
 
 interface PortfolioItem {
   id: string;
@@ -24,67 +22,67 @@ interface PortfolioGalleryProps {
 const portfolioItems: PortfolioItem[] = [
   {
     id: "1",
-    title: "Luxury Villa Walkthrough",
-    category: "Unreal Walkthrough",
-    image: archRender,
-    description: "Interactive exterior walkthrough with real-time lighting and immersive navigation",
-    tools: ["Unreal Engine", "3ds Max", "Corona"],
+    title: "Modern Living Room Visualization",
+    category: "Interior Design",
+    image: "/interior_render_01.png",
+    description: "Luxurious living room with premium materials, perfect lighting setup and contemporary furniture arrangement",
+    tools: ["3ds Max", "V-Ray", "Corona Renderer"],
     year: "2024",
-    type: "video",
+    type: "image",
   },
   {
     id: "2", 
-    title: "VR Showroom Experience",
-    category: "VR Experience",
-    image: vfxBreakdown,
-    description: "Immersive VR environment for product showcase with interactive elements",
-    tools: ["Unreal Engine", "Blueprint", "C++"],
+    title: "Interactive Kitchen Walkthrough",
+    category: "Walkthrough Animation",
+    image: "/walkthrough_01.gif",
+    description: "Immersive animated walkthrough showcasing modern kitchen design with interactive elements",
+    tools: ["Unreal Engine", "3ds Max", "Blueprint"],
     year: "2024",
     type: "video",
   },
   {
     id: "3",
-    title: "Interactive Office Interior",
-    category: "Unreal Walkthrough",
-    image: animationFrame,
-    description: "Interior walkthrough with Lumen global illumination and interactive features",
-    tools: ["Unreal Engine", "Lumen", "PCG"],
+    title: "Bedroom Interior Design",
+    category: "Interior Design",
+    image: "/interior_render_02.png",
+    description: "Elegant bedroom visualization with ambient lighting and cozy atmosphere",
+    tools: ["3ds Max", "Corona Renderer", "Photoshop"],
+    year: "2024",
+    type: "image",
+  },
+  {
+    id: "4",
+    title: "Living Room Animation",
+    category: "Walkthrough Animation", 
+    image: "/walkthrough_02.gif",
+    description: "Dynamic living room walkthrough with realistic lighting and material representation",
+    tools: ["Unreal Engine", "Lumen", "Blueprint"],
     year: "2024",
     type: "video",
   },
   {
-    id: "4",
-    title: "Architectural Visualization",
-    category: "3D Rendering", 
-    image: archRender,
-    description: "Photorealistic architectural renders with advanced material workflows",
+    id: "5",
+    title: "Office Space Visualization",
+    category: "Interior Design",
+    image: "/interior_render_03.png",
+    description: "Professional office interior with modern workspace design and natural lighting",
     tools: ["3ds Max", "V-Ray", "Corona"],
     year: "2023",
     type: "image",
   },
   {
-    id: "5",
-    title: "Real-time Landscape",
-    category: "Unreal Environment",
-    image: vfxBreakdown,
-    description: "Dynamic outdoor environment with procedural generation and Path Tracing",
-    tools: ["Unreal Engine", "Path Tracing", "Landscape"],
-    year: "2024",
-    type: "video",
-  },
-  {
     id: "6",
-    title: "VR Training Simulation",
-    category: "VR Experience",
-    image: animationFrame,
-    description: "Educational VR experience with interactive training modules and user interfaces",
-    tools: ["Unreal Engine", "VR SDK", "Blueprint"],
-    year: "2023",
+    title: "Drawing Room Interactive Tour",
+    category: "Walkthrough Animation",
+    image: "/walkthrough_03.gif",
+    description: "High-quality 4K drawing room walkthrough with detailed material work and lighting",
+    tools: ["Unreal Engine", "Path Tracing", "DaVinci Resolve"],
+    year: "2024",
     type: "video",
   },
 ];
 
-const categories = ["All", "Unreal Walkthrough", "VR Experience", "Unreal Environment", "3D Rendering"];
+const categories = ["All", "Interior Design", "Walkthrough Animation", "Architectural Visualization"];
 
 export default function PortfolioGallery({ onItemClick }: PortfolioGalleryProps) {
   const [activeCategory, setActiveCategory] = useState("All");
