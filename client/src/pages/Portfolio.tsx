@@ -7,6 +7,7 @@ import SkillsShowcase from "@/components/SkillsShowcase";
 import AboutSection from "@/components/AboutSection";
 import ContactForm from "@/components/ContactForm";
 import CustomCursor from "@/components/CustomCursor";
+import { MapPin, Mail, Globe, Clapperboard } from "lucide-react";
 
 export default function Portfolio() {
   const heroRef = useRef<HTMLDivElement>(null);
@@ -81,10 +82,10 @@ export default function Portfolio() {
             <div className="grid md:grid-cols-3 gap-8">
               <div>
                 <div className="text-2xl font-display font-bold bg-gradient-to-r from-primary to-primary/60 bg-clip-text text-transparent mb-4">
-                  VFX.ARTIST
+                  MOHD USAMA KHAN
                 </div>
                 <p className="text-muted-foreground">
-                  Bringing imagination to life through cutting-edge 3D visualization and VFX.
+                  Hollywood VFX Artist specializing in 3D visualization, architectural walkthroughs, and immersive experiences for global brands and film studios.
                 </p>
               </div>
               
@@ -94,24 +95,28 @@ export default function Portfolio() {
                   <button 
                     onClick={() => scrollToSection("portfolio")}
                     className="block text-muted-foreground hover:text-primary transition-colors"
+                    data-testid="footer-link-portfolio"
                   >
                     Portfolio
                   </button>
                   <button 
                     onClick={() => scrollToSection("skills")}
                     className="block text-muted-foreground hover:text-primary transition-colors"
+                    data-testid="footer-link-skills"
                   >
                     Skills
                   </button>
                   <button 
                     onClick={() => scrollToSection("about")}
                     className="block text-muted-foreground hover:text-primary transition-colors"
+                    data-testid="footer-link-about"
                   >
                     About
                   </button>
                   <button 
                     onClick={() => scrollToSection("contact")}
                     className="block text-muted-foreground hover:text-primary transition-colors"
+                    data-testid="footer-link-contact"
                   >
                     Contact
                   </button>
@@ -121,9 +126,22 @@ export default function Portfolio() {
               <div>
                 <h4 className="font-semibold mb-4">Connect</h4>
                 <div className="space-y-2 text-sm text-muted-foreground">
-                  <div>Yamuna Vihar, Delhi</div>
-                  <div>amakhan99@gmail.com</div>
-                  <div>Available for worldwide projects</div>
+                  <div className="flex items-center gap-2">
+                    <MapPin className="w-4 h-4" />
+                    <span>Yamuna Vihar, Delhi, India</span>
+                  </div>
+                  <div className="flex items-center gap-2">
+                    <Mail className="w-4 h-4" />
+                    <span>amakhan99@gmail.com</span>
+                  </div>
+                  <div className="flex items-center gap-2">
+                    <Globe className="w-4 h-4" />
+                    <span>Available for global projects</span>
+                  </div>
+                  <div className="flex items-center gap-2">
+                    <Clapperboard className="w-4 h-4" />
+                    <span>IMDB: "Here" (2024) Film Credit</span>
+                  </div>
                 </div>
               </div>
             </div>

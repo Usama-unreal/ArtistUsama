@@ -9,8 +9,8 @@ export default function AboutSection() {
   const sectionRef = useRef<HTMLDivElement>(null);
 
   const achievements = [
-    { icon: <Award className="w-5 h-5" />, label: "Professional Projects", count: "50+" },
-    { icon: <Users className="w-5 h-5" />, label: "VR Experiences", count: "15+" },
+    { icon: <Award className="w-5 h-5" />, label: "Hollywood Film Credit", count: "Here (2024)" },
+    { icon: <Users className="w-5 h-5" />, label: "Professional Projects", count: "75+" },
     { icon: <Calendar className="w-5 h-5" />, label: "Years Experience", count: "6+" },
   ];
 
@@ -68,7 +68,7 @@ export default function AboutSection() {
               <div className="aspect-[3/4] relative overflow-hidden rounded-lg bg-gradient-to-br from-primary/20 to-primary/5">
                 <img 
                   src={profileImage}
-                  alt="Mohd Usama Khan - Unreal Engine Artist"
+                  alt="Mohd Usama Khan - Hollywood VFX Artist"
                   className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-background/40 to-transparent" />
@@ -107,48 +107,48 @@ export default function AboutSection() {
             isInView ? "opacity-100 translate-x-0" : "opacity-0 translate-x-8"
           }`}>
             <div>
-              <h2 className="text-5xl md:text-6xl font-display font-bold mb-6 bg-gradient-to-r from-primary to-primary/60 bg-clip-text text-transparent">
-                Unreal Engine Artist & 3D Visualizer
+              <h2 className="text-4xl md:text-5xl font-display font-bold mb-6 bg-gradient-to-r from-primary to-primary/60 bg-clip-text text-transparent">
+                Hollywood VFX Artist & 3D Visualization Specialist
               </h2>
               <p className="text-xl text-muted-foreground mb-6 leading-relaxed">
-                Real-Time ArchViz | VR Experiences | Interactive Walkthroughs
+                Film VFX | Commercial Campaigns | Architectural Visualization | Immersive Experiences
               </p>
             </div>
 
             <div className="space-y-6 text-foreground/90 leading-relaxed">
               <p>
-                I'm <span className="text-primary font-medium">Mohd Usama Khan</span>, a specialized Unreal Engine Artist and 3D Visualizer. 
-                With <span className="text-primary font-medium">6+ years of professional expertise</span>, I've delivered 50+ architectural visualization projects 
-                spanning residential complexes, commercial spaces, and interactive VR experiences.
+                I'm <span className="text-primary font-medium">Mohd Usama Khan</span>, a Hollywood VFX Artist and 3D Visualization Specialist with 
+                <span className="text-primary font-medium">official IMDB credit</span> for major film "Here" (2024) starring Tom Hanks and Robin Wright. 
+                With <span className="text-primary font-medium">6+ years of professional expertise</span>, I've delivered 75+ projects spanning 
+                Hollywood films, global brand campaigns, and immersive architectural visualizations.
               </p>
               
               <p>
-                At <span className="text-primary font-medium">Double Negative Pvt Ltd</span> since September 2022, I develop 
-                photorealistic architectural visualizations and interactive walkthroughs using Unreal Engine 5. My work includes optimizing 
-                complex 3D scenes for real-time performance while maintaining visual fidelity, with projects ranging from luxury residential 
-                towers to commercial exhibition spaces.
+                My professional experience includes contributing to <span className="text-primary font-medium">major Hollywood productions</span> 
+                and working with <span className="text-primary font-medium">international brands like LG, Philips, and Tata Motors</span>. 
+                I specialize in photorealistic visualization, advanced particle systems, green screen integration, and environment creation 
+                using cutting-edge technology including Unreal Engine 5, 3ds Max, and industry-standard VFX pipelines.
               </p>
 
               <p>
-                My technical approach focuses on <span className="text-primary font-medium">performance optimization and visual quality</span>. 
-                I've successfully optimized 3.2M+ polygon interior scenes to maintain 90 FPS on mobile VR platforms, utilizing 
-                <span className="text-primary font-medium">Unreal Engine's Lumen Global Illumination and Path Tracing</span> 
-                for photorealistic lighting while implementing HLODs and instancing to reduce draw calls by up to 42%.
+                My technical expertise spans <span className="text-primary font-medium">Hollywood-grade VFX pipelines</span> to commercial 
+                advertising and architectural visualization. I excel in <span className="text-primary font-medium">de-aging sequences, 
+                environment extensions, camera tracking, and complex compositing</span> while maintaining the highest industry standards 
+                for visual quality and technical precision.
               </p>
 
               <p>
-                My technical expertise includes <span className="text-primary font-medium">C++, Python, and SQL</span> for automation and data processing, 
-                <span className="text-primary font-medium">3ds Max, Corona Renderer, and V-Ray</span> for asset creation, plus Blueprint scripting for 
-                interactive functionality. I've developed reusable component libraries containing 20+ Blueprint modules that reduce iteration 
-                time by approximately 25% across similar architectural projects.
+                Recent achievements include contributing to a <span className="text-primary font-medium">$50M+ Hollywood production</span> 
+                with Robert Zemeckis, creating global campaigns for Fortune 500 companies, and delivering premium architectural 
+                visualizations for international real estate developments. My work consistently meets the demanding standards 
+                of Hollywood studios, major advertising agencies, and luxury real estate developers worldwide.
               </p>
 
               <p>
-                Based in <span className="text-primary font-medium">Delhi</span> and working with international clients, I specialize in 
-                delivering architectural visualizations and VR experiences on compressed timelines. Recent projects include a complete 
-                residential tower walkthrough delivered in 10 business days, and an interactive exhibition stall with real-time material 
-                customization completed <span className="text-primary font-medium">30% faster than projected timeline</span> through 
-                automated asset pipeline and pre-optimized material libraries.
+                Based in <span className="text-primary font-medium">Delhi</span> and collaborating with global studios, I bring 
+                Hollywood-level production values to every project. My comprehensive skill set bridges the gap between 
+                <span className="text-primary font-medium">cinematic storytelling and technical precision</span>, delivering 
+                exceptional results whether for major film productions, international advertising campaigns, or luxury real estate developments.
               </p>
             </div>
 
@@ -185,11 +185,11 @@ export default function AboutSection() {
               <MagneticButton 
                 variant="outline" 
                 size="lg"
-                onClick={handleViewCredentials}
+                onClick={() => window.open('https://www.imdb.com/title/tt18272208/', '_blank', 'noopener,noreferrer')}
                 data-testid="button-view-credentials"
                 intensity={35}
               >
-                View Credentials
+                View IMDB Credit
               </MagneticButton>
             </div>
 

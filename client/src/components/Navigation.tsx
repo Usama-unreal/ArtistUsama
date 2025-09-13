@@ -48,11 +48,11 @@ export default function Navigation({ onNavigate }: NavigationProps) {
         <div className="flex items-center justify-between">
           {/* Logo/Brand */}
           <div 
-            className="text-2xl font-display font-bold bg-gradient-to-r from-primary to-primary/60 bg-clip-text text-transparent cursor-pointer hover-elevate px-2 py-1"
+            className="text-xl font-display font-bold bg-gradient-to-r from-primary to-primary/60 bg-clip-text text-transparent cursor-pointer hover-elevate px-2 py-1"
             onClick={() => handleNavClick("home")}
             data-testid="brand-logo"
           >
-            VFX.ARTIST
+            MOHD USAMA KHAN
           </div>
 
           {/* Desktop Navigation */}

@@ -43,10 +43,12 @@ export default function ContactForm() {
   const { toast } = useToast();
 
   const projectTypes = [
+    "Hollywood Film VFX",
+    "Commercial Advertising", 
     "Architectural Visualization",
-    "VFX & Motion Graphics", 
+    "Music Video Production",
     "Product Visualization",
-    "Animation & Rendering",
+    "3D Animation & Rendering",
     "Consultation",
     "Other"
   ];
@@ -61,8 +63,8 @@ export default function ContactForm() {
 
   const socialLinks = [
     { icon: <Linkedin className="w-5 h-5" />, label: "LinkedIn", url: "https://www.linkedin.com/in/mohd-usama-khan-8bb400165/" },
-    { icon: <Instagram className="w-5 h-5" />, label: "Instagram", url: "https://instagram.com/YOUR_USERNAME" },
-    { icon: <Youtube className="w-5 h-5" />, label: "YouTube", url: "https://youtube.com/@YOUR_CHANNEL" },
+    { icon: <Instagram className="w-5 h-5" />, label: "Instagram", url: "https://instagram.com/usamakhan_vfx" },
+    { icon: <Youtube className="w-5 h-5" />, label: "YouTube", url: "https://youtube.com/@UsamaKhanVFX" },
   ];
 
   const handleInputChange = (field: keyof ContactFormData, value: string) => {
